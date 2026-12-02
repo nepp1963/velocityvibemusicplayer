@@ -11,8 +11,8 @@ import { getManual, getManualUI, type ManualBlock, type ManualSection } from "..
 export const Route = createFileRoute("/manual")({
   head: () => ({
     meta: [
-      { title: "User Manual — SUNO Playlist Player" },
-      { name: "description", content: "Complete guide to using the SUNO Playlist Player web app." },
+      { title: "User Manual — VelocityVibes Music Player" },
+      { name: "description", content: "Complete guide to using the VelocityVibes Music Player web app." },
     ],
   }),
   component: ManualPage,

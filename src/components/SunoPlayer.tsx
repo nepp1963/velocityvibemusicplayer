@@ -3,7 +3,7 @@ import { getSunoMeta } from "../lib/fetchSunoTitle";
 import { useI18n } from "../lib/i18n";
 import { useColorScheme } from "./ColorSchemeProvider";
 import { COLOR_SCHEMES } from "../lib/themes";
-import nepp1963Logo from "../assets/nepp1963-logo.webp";
+import nepp1963Logo from "../../public/velocityvibe-logo.png";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   Play,
