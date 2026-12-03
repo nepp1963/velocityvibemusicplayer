@@ -1732,8 +1732,8 @@ export default function SunoPlayer() {
             />
           </a>
           <h1 className="text-2xl font-bold text-foreground tracking-tight font-[var(--font-display)]">
-            <span className="text-primary">VelocityVibes</span>{" "}
-            {t("title").replace(/^VelocityVibes\s*/i, "")}
+            <span className="text-primary">VelocityVibe</span>{" "}
+            {t("title").replace(/^VelocityVibes?\s*/i, "")}
           </h1>
         </div>
         <p className="text-muted-foreground text-sm ml-[52px]">{t("subtitle")}</p>

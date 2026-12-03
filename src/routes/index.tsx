@@ -13,7 +13,7 @@ export const Route = createFileRoute("/")({
   component: Index,
   head: () => ({
     meta: [
-      { title: "VelocityVibes Music Player — Play & Manage Your SUNO Tracks" },
+      { title: "VelocityVibe Music Player — Play & Manage Your SUNO Tracks" },
       { name: "description", content: "A sleek web player to manage and play music from SUNO. Add, reorder, shuffle and save your playlists." },
     ],
   }),
